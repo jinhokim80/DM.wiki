@@ -9,3 +9,10 @@
 * [BAM](https://en.wikipedia.org/wiki/Binary_Alignment_Map)
 * [Samtools](https://samtools.github.io/hts-specs/SAMv1.pdf)
 
+<iframe width="420" height="315"
+src="https://www.youtube.com/watch?v=9YxExTSwgPM">
+</iframe>
+
+### Install Jupyter Lab
+`conda install -c conda-forge jupyterlab`
+
